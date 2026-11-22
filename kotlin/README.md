@@ -32,7 +32,6 @@ Not yet published to a Maven repository. Include this Gradle build from a checko
 
 `jvmTest/ReferenceServerTest.kt` runs the host and MCP client end to end against `reference/python/server.py`: at `KAHF_REFERENCE_URL` when set, else started by the test when `python3` has `mcp>=2.3` and `uvicorn`, else skipped (Linux CI).
 
-Dependencies and their licences: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Contributing and licence
 
